@@ -24,42 +24,24 @@
         "rounded": false
       }
     },
-    "image-with-text-overlay": {
-      "type": "image-with-text-overlay",
+    "rich_text_wnwMVp": {
+      "type": "rich-text",
       "blocks": {
-        "heading": {
+        "heading_hezanj": {
           "type": "heading",
-          "disabled": true,
           "settings": {
-            "heading": "ROVIC / WALK THE COURSE",
+            "heading": "&nbsp;How can we help?&nbsp;",
             "heading_size": "title-lg tracking-heading",
-            "heading_tag": "h1",
+            "heading_tag": "h2",
             "highlighted_text": "none",
             "highlighted_scribble": "circle",
             "highlighted_reveal": false
           }
         },
-        "text": {
+        "text_X8yJPq": {
           "type": "text",
-          "disabled": true,
           "settings": {
-            "text": "<p><em>A Lighter Way to Play.</em></p>",
-            "text_font": "body",
-            "text_size": "subtext-lg",
-            "text_max_size": 32,
-            "text_line_height": 1.6,
-            "text_letter_spacing": 0,
-            "text_capitalize": false,
-            "secondary_color": false,
-            "highlighted_text": "text",
-            "highlighted_scribble": "circle"
-          }
-        },
-        "text_hh68gF": {
-          "type": "text",
-          "disabled": true,
-          "settings": {
-            "text": "<p>Rovic push carts are made for golfers who want to walk more freely, carry less, and stay focused on the round ahead.</p>",
+            "text": "<p>Find answers about shipping,returns,warranty, and your Rovic cart, or email our team.</p>",
             "text_font": "body",
             "text_size": "subtext-md",
             "text_max_size": 32,
@@ -70,40 +52,216 @@
             "highlighted_text": "none",
             "highlighted_scribble": "circle"
           }
+        },
+        "button_rB6qMC": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style": "primary",
+            "button_size": "md",
+            "button_external": false,
+            "button_icon": true
+          }
         }
       },
       "block_order": [
-        "heading",
-        "text",
-        "text_hh68gF"
+        "heading_hezanj",
+        "text_X8yJPq",
+        "button_rB6qMC"
       ],
+      "name": "t:sections.rich-text.name",
       "settings": {
-        "transparent_header": true,
-        "image": "shopify://shop_images/ChatGPT_Image_2026_6_15__20_27_48_3a0f50e0-9e44-47a0-86f6-a15238978313.png",
-        "image_height": "750px",
-        "content_width": "large",
-        "content_position": "md:items-center md:justify-start",
-        "text_alignment": "left",
-        "image_height_mobile": "auto",
-        "content_position_mobile": "items-end justify-start",
+        "text_alignment": "center",
         "text_alignment_mobile": "left",
-        "color_text": "#ffffff",
+        "heading": "",
+        "heading_size": "title-md",
+        "heading_alignment": "text-left md:items-end md:flex-row",
+        "heading_width": "small",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "button_label": "",
+        "button_link": "",
+        "button_external": false,
+        "button_icon": true,
+        "highlighted_text": "none",
+        "highlighted_scribble": "circle",
+        "highlighted_reveal": false,
+        "color_text": "",
         "color_background": "",
         "gradient_background": "",
-        "color_highlight": "#e0a580",
+        "color_highlight": "",
         "gradient_highlight": "",
-        "color_button_text": "#171717",
-        "color_button_background": "#ffffff",
+        "color_button_text": "",
+        "color_button_background": "",
         "color_button_gradient": "",
-        "color_overlay": "#171717",
-        "overlay_opacity": 50,
-        "padding_top": 0,
-        "padding_bottom": 0,
+        "padding_top": 72,
+        "padding_bottom": 100,
         "divider": false,
-        "full_width": true,
-        "rounded": true,
-        "enable_parallax": false,
-        "parallax_direction": "vertical"
+        "narrow": true,
+        "rounded": false
+      }
+    },
+    "multicolumn_k3TqQC": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_zAKH3H": {
+          "type": "column",
+          "settings": {
+            "show_border": false,
+            "text_alignment": "left",
+            "text_alignment_mobile": "left",
+            "image_ratio": "adapt",
+            "heading": "&nbsp;Shipping&nbsp;",
+            "heading_size": "text-lg-2xl",
+            "text": "<p>Free shipping on orders over $49.90. Orders are processed in 1-3 business days and usually arrive within 3-7 business days in the 48 contiguous US states.</p>",
+            "button_label": "View Shipping Policy",
+            "button_link": "",
+            "button_style": "secondary",
+            "button_external": false,
+            "button_icon": true,
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "column_4L6ipi": {
+          "type": "column",
+          "settings": {
+            "show_border": false,
+            "text_alignment": "left",
+            "text_alignment_mobile": "left",
+            "image_ratio": "adapt",
+            "heading": "&nbsp;<strong>Returns & Refunds</strong>&nbsp;",
+            "heading_size": "text-lg-2xl",
+            "text": "<p>Request a return within 30 days of delivery. Items damaged in shipping or sent in error must be reported within 7 days of delivery.</p>",
+            "button_label": "View Return Policy",
+            "button_link": "",
+            "button_style": "secondary",
+            "button_external": false,
+            "button_icon": true,
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "column_w7BKyc": {
+          "type": "column",
+          "settings": {
+            "show_border": false,
+            "text_alignment": "left",
+            "text_alignment_mobile": "left",
+            "image_ratio": "adapt",
+            "heading": "&nbsp;<strong>Warranty</strong>&nbsp;",
+            "heading_size": "text-lg-2xl",
+            "text": "<p>Rovic golf cart frames are covered for 3 years and other parts for 1 year. See when your warranty starts.</p>",
+            "button_label": "View Warranty",
+            "button_link": "",
+            "button_style": "secondary",
+            "button_external": false,
+            "button_icon": true,
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "column_nGbnLX": {
+          "type": "column",
+          "settings": {
+            "show_border": false,
+            "text_alignment": "left",
+            "text_alignment_mobile": "left",
+            "image_ratio": "adapt",
+            "heading": "&nbsp;<strong>FAQ</strong>&nbsp;",
+            "heading_size": "text-lg-2xl",
+            "text": "<p>Quick answers to common questions about orders, shipping, and returns.<br/></p>",
+            "button_label": "Read the FAQ",
+            "button_link": "",
+            "button_style": "secondary",
+            "button_external": false,
+            "button_icon": true,
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "column_jhqHF4": {
+          "type": "column",
+          "settings": {
+            "show_border": false,
+            "text_alignment": "left",
+            "text_alignment_mobile": "left",
+            "image_ratio": "adapt",
+            "heading": "&nbsp;<strong>Contact Us</strong>&nbsp;",
+            "heading_size": "text-lg-2xl",
+            "text": "<p>Email support@rovicsportsusa.com. We aim to reply within 1 business day, Monday-Friday, 9am-5pm PT.</p>",
+            "button_label": "Contact Us",
+            "button_link": "",
+            "button_style": "secondary",
+            "button_external": false,
+            "button_icon": true,
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "column_w76Pf9": {
+          "type": "column",
+          "settings": {
+            "show_border": false,
+            "text_alignment": "left",
+            "text_alignment_mobile": "left",
+            "image_ratio": "adapt",
+            "heading": "&nbsp;<strong>Downloads</strong>&nbsp;",
+            "heading_size": "text-lg-2xl",
+            "text": "<p>Product documents for your Rovic cart.</p>",
+            "button_label": "View Downloads",
+            "button_link": "",
+            "button_style": "secondary",
+            "button_external": false,
+            "button_icon": true,
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        }
+      },
+      "block_order": [
+        "column_zAKH3H",
+        "column_4L6ipi",
+        "column_w7BKyc",
+        "column_nGbnLX",
+        "column_jhqHF4",
+        "column_w76Pf9"
+      ],
+      "name": "t:sections.multicolumn.name",
+      "settings": {
+        "gap": "large",
+        "columns": 3,
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "heading": "Multicolumn",
+        "heading_size": "title-md",
+        "heading_alignment": "text-center md:items-center",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "button_label": "",
+        "button_link": "",
+        "button_external": false,
+        "button_icon": true,
+        "highlighted_text": "none",
+        "highlighted_scribble": "circle",
+        "highlighted_reveal": false,
+        "color_text": "",
+        "color_background": "",
+        "gradient_background": "",
+        "color_highlight": "",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "padding_top": 72,
+        "padding_bottom": 72,
+        "divider": false,
+        "full_width": false,
+        "rounded": false
       }
     },
     "images-with-text": {
@@ -248,161 +406,6 @@
         "color_background": "",
         "gradient_background": "",
         "color_highlight": "#ccd8b5",
-        "gradient_highlight": "",
-        "color_button_text": "",
-        "color_button_background": "",
-        "color_button_gradient": "",
-        "padding_top": 72,
-        "padding_bottom": 72,
-        "divider": false,
-        "full_width": false,
-        "rounded": false
-      }
-    },
-    "timeline_NGGmwh": {
-      "type": "timeline",
-      "blocks": {
-        "content_GAqY7J": {
-          "type": "content",
-          "settings": {
-            "image": "shopify://shop_images/cd65d0e4-9539-463e-bbda-263072902420.png",
-            "subheading": "2020",
-            "heading": "The Beginning",
-            "heading_tag": "h2",
-            "text": "<p>Rovic begins with a simple question: how can a push cart make walking the course feel easier?</p>",
-            "button_label": "",
-            "button_link": "",
-            "button_style": "primary",
-            "button_external": false,
-            "button_icon": true,
-            "highlighted_text": "none",
-            "highlighted_scribble": "circle",
-            "highlighted_reveal": false
-          }
-        },
-        "content_fKEkUk": {
-          "type": "content",
-          "settings": {
-            "image": "shopify://shop_images/ec292f69-ff9b-4a36-92ed-c5e1148fb00e.png",
-            "subheading": "2021",
-            "heading": "Built for the Walk",
-            "heading_tag": "h2",
-            "text": "<p>The RV Series brings practical control, dependable support and compact folding into the everyday round.</p>",
-            "button_label": "",
-            "button_link": "",
-            "button_style": "primary",
-            "button_external": false,
-            "button_icon": true,
-            "highlighted_text": "none",
-            "highlighted_scribble": "circle",
-            "highlighted_reveal": false
-          }
-        },
-        "content_ncbTBA": {
-          "type": "content",
-          "settings": {
-            "image": "shopify://shop_images/rovic_rv1s_generated-frame_1672x941_v04.png",
-            "subheading": "2023",
-            "heading": "Compact by Design",
-            "heading_tag": "h2",
-            "text": "<p>Storage becomes part of the design process—not an afterthought after the round.</p>",
-            "button_label": "",
-            "button_link": "",
-            "button_style": "primary",
-            "button_external": false,
-            "button_icon": true,
-            "highlighted_text": "none",
-            "highlighted_scribble": "circle",
-            "highlighted_reveal": false
-          }
-        },
-        "content_KrFPef": {
-          "type": "content",
-          "settings": {
-            "image": "shopify://shop_images/01_7c89223c-54cb-462e-a189-44752a511a48.jpg",
-            "subheading": "2024",
-            "heading": "A New Chapter: QFC",
-            "heading_tag": "h2",
-            "text": "<p>A new-generation Rovic push cart designed for stable movement, compact storage and a smoother walk from car park to first tee.</p>",
-            "button_label": "",
-            "button_link": "",
-            "button_style": "primary",
-            "button_external": false,
-            "button_icon": true,
-            "highlighted_text": "none",
-            "highlighted_scribble": "circle",
-            "highlighted_reveal": false
-          }
-        }
-      },
-      "block_order": [
-        "content_GAqY7J",
-        "content_fKEkUk",
-        "content_ncbTBA",
-        "content_KrFPef"
-      ],
-      "name": "t:sections.timeline.name",
-      "settings": {
-        "show_arrows": false,
-        "show_navigation": true,
-        "layout": "image_first",
-        "image_ratio": "portrait",
-        "image_ratio_mobile": "wide",
-        "heading": "BUILT OVER TIME",
-        "heading_size": "title-md",
-        "heading_alignment": "text-left md:items-end md:flex-row",
-        "heading_tag": "h2",
-        "subheading": "Made for the rounds ahead.",
-        "description": "",
-        "highlighted_text": "none",
-        "highlighted_scribble": "circle",
-        "highlighted_reveal": false,
-        "color_text": "#ffffff",
-        "color_background": "#171717",
-        "gradient_background": "",
-        "color_highlight": "",
-        "gradient_highlight": "",
-        "color_button_text": "#171717",
-        "color_button_background": "#ffffff",
-        "color_button_gradient": "",
-        "padding_top": 72,
-        "padding_bottom": 72,
-        "divider": false,
-        "full_width": false,
-        "rounded": true
-      }
-    },
-    "featured_collection_cxMCEy": {
-      "type": "featured-collection",
-      "name": "t:sections.featured-collection.name",
-      "settings": {
-        "collection": "",
-        "products": [
-          "rovic-qfc",
-          "rovic-rv1c-compact",
-          "rovic-rv1s-swivel",
-          "rovic-rv2l-lite",
-          "rovic-rv3j-junior"
-        ],
-        "product_limit": 6,
-        "columns": 5,
-        "carousel_on_desktop": true,
-        "show_view_all": false,
-        "columns_mobile": "1",
-        "swipe_on_mobile": true,
-        "heading": "One Walk. Different Ways to Play.",
-        "heading_size": "title-md",
-        "heading_alignment": "text-left md:items-end md:flex-row",
-        "heading_tag": "h2",
-        "subheading": "From compact storage to swivel handling and junior-ready design, find the Rovic that fits your round.",
-        "description": "",
-        "highlighted_text": "none",
-        "highlighted_scribble": "circle",
-        "highlighted_reveal": false,
-        "color_text": "",
-        "color_background": "",
-        "gradient_background": "",
-        "color_highlight": "",
         "gradient_highlight": "",
         "color_button_text": "",
         "color_button_background": "",
@@ -739,11 +742,10 @@
   },
   "order": [
     "main",
-    "image-with-text-overlay",
+    "rich_text_wnwMVp",
+    "multicolumn_k3TqQC",
     "images-with-text",
     "portfolio",
-    "timeline_NGGmwh",
-    "featured_collection_cxMCEy",
     "scrolling-text",
     "testimonials",
     "rich-text",
