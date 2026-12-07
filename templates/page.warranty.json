@@ -24,114 +24,24 @@
         "rounded": false
       }
     },
-    "image-with-text-overlay": {
-      "type": "image-with-text-overlay",
+    "rich_text_VftAyD": {
+      "type": "rich-text",
       "blocks": {
-        "heading": {
+        "heading_eRDtwi": {
           "type": "heading",
-          "disabled": true,
           "settings": {
-            "heading": "ROVIC / WALK THE COURSE",
+            "heading": "&nbsp;Warranty&nbsp;",
             "heading_size": "title-lg tracking-heading",
-            "heading_tag": "h1",
+            "heading_tag": "h2",
             "highlighted_text": "none",
             "highlighted_scribble": "circle",
             "highlighted_reveal": false
           }
         },
-        "text": {
-          "type": "text",
-          "disabled": true,
-          "settings": {
-            "text": "<p><em>A Lighter Way to Play.</em></p>",
-            "text_font": "body",
-            "text_size": "subtext-lg",
-            "text_max_size": 32,
-            "text_line_height": 1.6,
-            "text_letter_spacing": 0,
-            "text_capitalize": false,
-            "secondary_color": false,
-            "highlighted_text": "text",
-            "highlighted_scribble": "circle"
-          }
-        },
-        "text_hh68gF": {
-          "type": "text",
-          "disabled": true,
-          "settings": {
-            "text": "<p>Rovic push carts are made for golfers who want to walk more freely, carry less, and stay focused on the round ahead.</p>",
-            "text_font": "body",
-            "text_size": "subtext-md",
-            "text_max_size": 32,
-            "text_line_height": 1.6,
-            "text_letter_spacing": 0,
-            "text_capitalize": false,
-            "secondary_color": false,
-            "highlighted_text": "none",
-            "highlighted_scribble": "circle"
-          }
-        }
-      },
-      "block_order": [
-        "heading",
-        "text",
-        "text_hh68gF"
-      ],
-      "settings": {
-        "transparent_header": true,
-        "image": "shopify://shop_images/ChatGPT_Image_2026_6_15__20_27_48_3a0f50e0-9e44-47a0-86f6-a15238978313.png",
-        "image_height": "750px",
-        "content_width": "large",
-        "content_position": "md:items-center md:justify-start",
-        "text_alignment": "left",
-        "image_height_mobile": "auto",
-        "content_position_mobile": "items-end justify-start",
-        "text_alignment_mobile": "left",
-        "color_text": "#ffffff",
-        "color_background": "",
-        "gradient_background": "",
-        "color_highlight": "#e0a580",
-        "gradient_highlight": "",
-        "color_button_text": "#171717",
-        "color_button_background": "#ffffff",
-        "color_button_gradient": "",
-        "color_overlay": "#171717",
-        "overlay_opacity": 50,
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "divider": false,
-        "full_width": true,
-        "rounded": true,
-        "enable_parallax": false,
-        "parallax_direction": "vertical"
-      }
-    },
-    "images-with-text": {
-      "type": "images-with-text",
-      "blocks": {
-        "heading": {
-          "type": "heading",
-          "settings": {
-            "heading": "WHY ROVIC",
-            "heading_size": "title-md",
-            "heading_tag": "h2",
-            "highlighted_text": "scribble",
-            "highlighted_scribble": "basic-underline",
-            "highlighted_reveal": false
-          }
-        },
-        "subheading_648Epn": {
-          "type": "subheading",
-          "settings": {
-            "subheading": "The walk is part of the round.",
-            "subheading_size": "subtitle-md",
-            "secondary_color": true
-          }
-        },
-        "text": {
+        "text_NcnUxx": {
           "type": "text",
           "settings": {
-            "text": "<p>Golf feels better when your equipment moves with you—not against you. Rovic designs push carts around the moments that shape a walking round: leaving the car, setting up on the first tee, moving between shots, and packing down when the day is done.</p>",
+            "text": "<h3><strong>Rovic Limited Warranty</strong></h3><p><br/>Rovic warrants that its golf carts are free from defects in materials and workmanship under normal use for the periods below. When your warranty starts: if you bought your cart directly from Rovic, on this website or in Rovic's official online marketplace store, the warranty period starts on your order date. If you bought your cart earlier from another retailer, the warranty period starts on the date Rovic shipped that cart, based on its frame serial number and our shipping records. Please include the frame serial number with every warranty claim.</p><h3><br/>Coverage Periods</h3><p><br/>•Frame: 3 years<br/>•Other parts: 1 year</p><h3><br/>What's Covered</h3><p><br/>Defects in materials or workmanship that appear under normal use during the coverage period.<br/>If your order arrives damaged in shipping or is not what you ordered, please contact us within 7 days of delivery. Those cases are handled under our Refund & Return Policy. Defects you find more than 7 days after delivery are handled under this Limited Warranty.</p><h3><br/>What's Not Covered</h3><p><br/>•Normal wear<br/>•Misuse<br/>•Accidents<br/>•Improper assembly or folding (not following the product instructions)<br/>•Unauthorized modification or repair</p><h3><br/>How to Make a Claim</h3><p><br/>Email support@rovicsportsusa.com and include:<br/>•Your order number<br/>•Clear photos or video showing the issue<br/>•The product's serial number, if applicable<br/>We aim to reply within 1 business day (Monday-Friday, 9am-5pm PT, excluding US holidays).</p><h3><br/>What We Will Do</h3><p><br/>If a covered defect appears, we will, at our option, repair, replace, or refund the product. If you receive a defective item covered by this Limited Warranty, we'll ship a replacement at no extra cost.</p><h3><br/>Implied Warranties</h3><p><br/>To the extent permitted by law, any implied warranties are limited to the duration of this Limited Warranty.</p><h3><br/>Terms of Service</h3><p><br/>This page is provided in addition to our Terms of Service, which include this Limited Warranty and apply to all purchases. Please also see our Refund & Return Policy.</p><h3><br/>Questions?</h3><p><br/>Contact us at support@rovicsportsusa.com or visit https://www.rovicsportsusa.com/pages/contact.<br/></p>",
             "text_font": "body",
             "text_size": "subtext-md",
             "text_max_size": 32,
@@ -143,11 +53,11 @@
             "highlighted_scribble": "circle"
           }
         },
-        "button": {
+        "button_iybrMi": {
           "type": "button",
           "settings": {
-            "button_label": "Explore Push Carts",
-            "button_link": "shopify://collections/all-push-carts",
+            "button_label": "Email Support",
+            "button_link": "mailto:support@rovicsportsusa.com",
             "button_style": "primary",
             "button_size": "md",
             "button_external": false,
@@ -156,84 +66,18 @@
         }
       },
       "block_order": [
-        "heading",
-        "subheading_648Epn",
-        "text",
-        "button"
+        "heading_eRDtwi",
+        "text_NcnUxx",
+        "button_iybrMi"
       ],
+      "name": "t:sections.rich-text.name",
       "settings": {
-        "image": "shopify://shop_images/rovic_rv1s_generated-frame_1672x941_v03.png",
-        "image_ratio": "landscape",
-        "image_width": "medium",
-        "layout": "image_first",
         "text_alignment": "left",
         "text_alignment_mobile": "left",
-        "color_text": "",
-        "color_background": "",
-        "gradient_background": "",
-        "color_highlight": "",
-        "gradient_highlight": "",
-        "color_button_text": "",
-        "color_button_background": "",
-        "color_button_gradient": "",
-        "padding_top": 80,
-        "padding_bottom": 100,
-        "divider": false,
-        "full_width": false,
-        "rounded": true,
-        "enable_parallax": false
-      }
-    },
-    "portfolio": {
-      "type": "portfolio",
-      "blocks": {
-        "profile-1": {
-          "type": "profile",
-          "settings": {
-            "image": "shopify://shop_images/aad8099b-d9c8-4bf0-b85c-698709c86760.png",
-            "heading": "Movement That Feels Natural",
-            "text": "<p>Balanced wheel setups and practical handling help the cart follow the rhythm of the course.</p>",
-            "color_text": "#ffffff",
-            "color_background": "#4c5538"
-          }
-        },
-        "profile-2": {
-          "type": "profile",
-          "settings": {
-            "image": "shopify://shop_images/rovic_rv1s_generated-frame_1672x941_v04.png",
-            "heading": "Compact Where It Counts",
-            "text": "<p>A cart should earn its place in the trunk. Rovic folding designs make storage simpler before and after the round.</p>",
-            "color_text": "#ffffff",
-            "color_background": "#886a51"
-          }
-        },
-        "profile-3": {
-          "type": "profile",
-          "settings": {
-            "image": "shopify://shop_images/70af73ae-5a3e-4108-ae31-4d21a7d89d7d.png",
-            "heading": "Details With a Purpose",
-            "text": "<p>From bag support to console storage, every touchpoint is designed for the way golfers actually play.</p>",
-            "color_text": "#ffffff",
-            "color_background": "#2e2d45"
-          }
-        }
-      },
-      "block_order": [
-        "profile-1",
-        "profile-2",
-        "profile-3"
-      ],
-      "settings": {
-        "columns": 3,
-        "carousel_on_desktop": false,
-        "layout": "default",
-        "image_ratio": "portrait",
-        "image_ratio_mobile": "portrait",
-        "columns_mobile": "1",
-        "swipe_on_mobile": true,
         "heading": "",
         "heading_size": "title-md",
-        "heading_alignment": "text-left justify-start",
+        "heading_alignment": "text-left md:items-end md:flex-row",
+        "heading_width": "small",
         "heading_tag": "h2",
         "subheading": "",
         "description": "",
@@ -241,161 +85,6 @@
         "button_link": "",
         "button_external": false,
         "button_icon": true,
-        "highlighted_text": "scribble",
-        "highlighted_scribble": "circle",
-        "highlighted_reveal": false,
-        "color_text": "",
-        "color_background": "",
-        "gradient_background": "",
-        "color_highlight": "#ccd8b5",
-        "gradient_highlight": "",
-        "color_button_text": "",
-        "color_button_background": "",
-        "color_button_gradient": "",
-        "padding_top": 72,
-        "padding_bottom": 72,
-        "divider": false,
-        "full_width": false,
-        "rounded": false
-      }
-    },
-    "timeline_NGGmwh": {
-      "type": "timeline",
-      "blocks": {
-        "content_GAqY7J": {
-          "type": "content",
-          "settings": {
-            "image": "shopify://shop_images/cd65d0e4-9539-463e-bbda-263072902420.png",
-            "subheading": "2020",
-            "heading": "The Beginning",
-            "heading_tag": "h2",
-            "text": "<p>Rovic begins with a simple question: how can a push cart make walking the course feel easier?</p>",
-            "button_label": "",
-            "button_link": "",
-            "button_style": "primary",
-            "button_external": false,
-            "button_icon": true,
-            "highlighted_text": "none",
-            "highlighted_scribble": "circle",
-            "highlighted_reveal": false
-          }
-        },
-        "content_fKEkUk": {
-          "type": "content",
-          "settings": {
-            "image": "shopify://shop_images/ec292f69-ff9b-4a36-92ed-c5e1148fb00e.png",
-            "subheading": "2021",
-            "heading": "Built for the Walk",
-            "heading_tag": "h2",
-            "text": "<p>The RV Series brings practical control, dependable support and compact folding into the everyday round.</p>",
-            "button_label": "",
-            "button_link": "",
-            "button_style": "primary",
-            "button_external": false,
-            "button_icon": true,
-            "highlighted_text": "none",
-            "highlighted_scribble": "circle",
-            "highlighted_reveal": false
-          }
-        },
-        "content_ncbTBA": {
-          "type": "content",
-          "settings": {
-            "image": "shopify://shop_images/rovic_rv1s_generated-frame_1672x941_v04.png",
-            "subheading": "2023",
-            "heading": "Compact by Design",
-            "heading_tag": "h2",
-            "text": "<p>Storage becomes part of the design process—not an afterthought after the round.</p>",
-            "button_label": "",
-            "button_link": "",
-            "button_style": "primary",
-            "button_external": false,
-            "button_icon": true,
-            "highlighted_text": "none",
-            "highlighted_scribble": "circle",
-            "highlighted_reveal": false
-          }
-        },
-        "content_KrFPef": {
-          "type": "content",
-          "settings": {
-            "image": "shopify://shop_images/01_7c89223c-54cb-462e-a189-44752a511a48.jpg",
-            "subheading": "2024",
-            "heading": "A New Chapter: QFC",
-            "heading_tag": "h2",
-            "text": "<p>A new-generation Rovic push cart designed for stable movement, compact storage and a smoother walk from car park to first tee.</p>",
-            "button_label": "",
-            "button_link": "",
-            "button_style": "primary",
-            "button_external": false,
-            "button_icon": true,
-            "highlighted_text": "none",
-            "highlighted_scribble": "circle",
-            "highlighted_reveal": false
-          }
-        }
-      },
-      "block_order": [
-        "content_GAqY7J",
-        "content_fKEkUk",
-        "content_ncbTBA",
-        "content_KrFPef"
-      ],
-      "name": "t:sections.timeline.name",
-      "settings": {
-        "show_arrows": false,
-        "show_navigation": true,
-        "layout": "image_first",
-        "image_ratio": "portrait",
-        "image_ratio_mobile": "wide",
-        "heading": "BUILT OVER TIME",
-        "heading_size": "title-md",
-        "heading_alignment": "text-left md:items-end md:flex-row",
-        "heading_tag": "h2",
-        "subheading": "Made for the rounds ahead.",
-        "description": "",
-        "highlighted_text": "none",
-        "highlighted_scribble": "circle",
-        "highlighted_reveal": false,
-        "color_text": "#ffffff",
-        "color_background": "#171717",
-        "gradient_background": "",
-        "color_highlight": "",
-        "gradient_highlight": "",
-        "color_button_text": "#171717",
-        "color_button_background": "#ffffff",
-        "color_button_gradient": "",
-        "padding_top": 72,
-        "padding_bottom": 72,
-        "divider": false,
-        "full_width": false,
-        "rounded": true
-      }
-    },
-    "featured_collection_cxMCEy": {
-      "type": "featured-collection",
-      "name": "t:sections.featured-collection.name",
-      "settings": {
-        "collection": "",
-        "products": [
-          "rovic-qfc",
-          "rovic-rv1c-compact",
-          "rovic-rv1s-swivel",
-          "rovic-rv2l-lite",
-          "rovic-rv3j-junior"
-        ],
-        "product_limit": 6,
-        "columns": 5,
-        "carousel_on_desktop": true,
-        "show_view_all": false,
-        "columns_mobile": "1",
-        "swipe_on_mobile": true,
-        "heading": "One Walk. Different Ways to Play.",
-        "heading_size": "title-md",
-        "heading_alignment": "text-left md:items-end md:flex-row",
-        "heading_tag": "h2",
-        "subheading": "From compact storage to swivel handling and junior-ready design, find the Rovic that fits your round.",
-        "description": "",
         "highlighted_text": "none",
         "highlighted_scribble": "circle",
         "highlighted_reveal": false,
@@ -408,9 +97,9 @@
         "color_button_background": "",
         "color_button_gradient": "",
         "padding_top": 72,
-        "padding_bottom": 72,
+        "padding_bottom": 100,
         "divider": false,
-        "full_width": false,
+        "narrow": true,
         "rounded": false
       }
     },
@@ -739,11 +428,7 @@
   },
   "order": [
     "main",
-    "image-with-text-overlay",
-    "images-with-text",
-    "portfolio",
-    "timeline_NGGmwh",
-    "featured_collection_cxMCEy",
+    "rich_text_VftAyD",
     "scrolling-text",
     "testimonials",
     "rich-text",
