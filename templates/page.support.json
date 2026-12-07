@@ -98,7 +98,7 @@
         "color_button_background": "",
         "color_button_gradient": "",
         "padding_top": 72,
-        "padding_bottom": 100,
+        "padding_bottom": 52,
         "divider": false,
         "narrow": true,
         "rounded": false
@@ -110,7 +110,7 @@
         "column_zAKH3H": {
           "type": "column",
           "settings": {
-            "show_border": false,
+            "show_border": true,
             "text_alignment": "left",
             "text_alignment_mobile": "left",
             "image_ratio": "adapt",
@@ -129,7 +129,7 @@
         "column_4L6ipi": {
           "type": "column",
           "settings": {
-            "show_border": false,
+            "show_border": true,
             "text_alignment": "left",
             "text_alignment_mobile": "left",
             "image_ratio": "adapt",
@@ -148,7 +148,7 @@
         "column_w7BKyc": {
           "type": "column",
           "settings": {
-            "show_border": false,
+            "show_border": true,
             "text_alignment": "left",
             "text_alignment_mobile": "left",
             "image_ratio": "adapt",
@@ -167,7 +167,7 @@
         "column_nGbnLX": {
           "type": "column",
           "settings": {
-            "show_border": false,
+            "show_border": true,
             "text_alignment": "left",
             "text_alignment_mobile": "left",
             "image_ratio": "adapt",
@@ -186,7 +186,7 @@
         "column_jhqHF4": {
           "type": "column",
           "settings": {
-            "show_border": false,
+            "show_border": true,
             "text_alignment": "left",
             "text_alignment_mobile": "left",
             "image_ratio": "adapt",
@@ -205,7 +205,7 @@
         "column_w76Pf9": {
           "type": "column",
           "settings": {
-            "show_border": false,
+            "show_border": true,
             "text_alignment": "left",
             "text_alignment_mobile": "left",
             "image_ratio": "adapt",
@@ -236,7 +236,7 @@
         "columns": 3,
         "columns_mobile": "1",
         "swipe_on_mobile": true,
-        "heading": "Multicolumn",
+        "heading": "",
         "heading_size": "title-md",
         "heading_alignment": "text-center md:items-center",
         "heading_tag": "h2",
@@ -257,141 +257,100 @@
         "color_button_text": "",
         "color_button_background": "",
         "color_button_gradient": "",
-        "padding_top": 72,
+        "padding_top": 20,
         "padding_bottom": 72,
         "divider": false,
         "full_width": false,
         "rounded": false
       }
     },
-    "images-with-text": {
-      "type": "images-with-text",
+    "multicolumn_with_icons_b8LX6r": {
+      "type": "multicolumn-with-icons",
       "blocks": {
-        "heading": {
-          "type": "heading",
+        "column_KNQQXM": {
+          "type": "column",
           "settings": {
-            "heading": "WHY ROVIC",
-            "heading_size": "title-md",
-            "heading_tag": "h2",
-            "highlighted_text": "scribble",
-            "highlighted_scribble": "basic-underline",
-            "highlighted_reveal": false
-          }
-        },
-        "subheading_648Epn": {
-          "type": "subheading",
-          "settings": {
-            "subheading": "The walk is part of the round.",
-            "subheading_size": "subtitle-md",
-            "secondary_color": true
-          }
-        },
-        "text": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Golf feels better when your equipment moves with you—not against you. Rovic designs push carts around the moments that shape a walking round: leaving the car, setting up on the first tee, moving between shots, and packing down when the day is done.</p>",
-            "text_font": "body",
-            "text_size": "subtext-md",
-            "text_max_size": 32,
-            "text_line_height": 1.6,
-            "text_letter_spacing": 0,
-            "text_capitalize": false,
-            "secondary_color": false,
+            "icon": "none",
+            "custom_icon": "",
+            "heading": "Example title",
+            "text": "<p>Use this section to explain a set of product features, to link to a series of pages, or to answer common questions about your products.</p>",
             "highlighted_text": "none",
             "highlighted_scribble": "circle"
           }
         },
-        "button": {
-          "type": "button",
+        "column_CaGgXD": {
+          "type": "column",
           "settings": {
-            "button_label": "Explore Push Carts",
-            "button_link": "shopify://collections/all-push-carts",
-            "button_style": "primary",
-            "button_size": "md",
-            "button_external": false,
-            "button_icon": true
+            "icon": "none",
+            "custom_icon": "",
+            "heading": "Example title",
+            "text": "<p>Use this section to explain a set of product features, to link to a series of pages, or to answer common questions about your products.</p>",
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "column_XpqK37": {
+          "type": "column",
+          "settings": {
+            "icon": "none",
+            "custom_icon": "",
+            "heading": "Example title",
+            "text": "<p>Use this section to explain a set of product features, to link to a series of pages, or to answer common questions about your products.</p>",
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "column_bTdWGX": {
+          "type": "column",
+          "settings": {
+            "icon": "support",
+            "custom_icon": "",
+            "heading": "Example title",
+            "text": "<p>Use this section to explain a set of product features, to link to a series of pages, or to answer common questions about your products.</p>",
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "column_EX4der": {
+          "type": "column",
+          "settings": {
+            "icon": "box",
+            "custom_icon": "",
+            "heading": "Example title",
+            "text": "<p>Use this section to explain a set of product features, to link to a series of pages, or to answer common questions about your products.</p>",
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "column_M6qjz9": {
+          "type": "column",
+          "settings": {
+            "icon": "shield",
+            "custom_icon": "",
+            "heading": "Example title",
+            "text": "<p>Use this section to explain a set of product features, to link to a series of pages, or to answer common questions about your products.</p>",
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
           }
         }
       },
       "block_order": [
-        "heading",
-        "subheading_648Epn",
-        "text",
-        "button"
+        "column_KNQQXM",
+        "column_CaGgXD",
+        "column_XpqK37",
+        "column_bTdWGX",
+        "column_EX4der",
+        "column_M6qjz9"
       ],
+      "disabled": true,
+      "name": "t:sections.multicolumn-with-icons.name",
       "settings": {
-        "image": "shopify://shop_images/rovic_rv1s_generated-frame_1672x941_v03.png",
-        "image_ratio": "landscape",
-        "image_width": "medium",
-        "layout": "image_first",
-        "text_alignment": "left",
-        "text_alignment_mobile": "left",
-        "color_text": "",
-        "color_background": "",
-        "gradient_background": "",
-        "color_highlight": "",
-        "gradient_highlight": "",
-        "color_button_text": "",
-        "color_button_background": "",
-        "color_button_gradient": "",
-        "padding_top": 80,
-        "padding_bottom": 100,
-        "divider": false,
-        "full_width": false,
-        "rounded": true,
-        "enable_parallax": false
-      }
-    },
-    "portfolio": {
-      "type": "portfolio",
-      "blocks": {
-        "profile-1": {
-          "type": "profile",
-          "settings": {
-            "image": "shopify://shop_images/aad8099b-d9c8-4bf0-b85c-698709c86760.png",
-            "heading": "Movement That Feels Natural",
-            "text": "<p>Balanced wheel setups and practical handling help the cart follow the rhythm of the course.</p>",
-            "color_text": "#ffffff",
-            "color_background": "#4c5538"
-          }
-        },
-        "profile-2": {
-          "type": "profile",
-          "settings": {
-            "image": "shopify://shop_images/rovic_rv1s_generated-frame_1672x941_v04.png",
-            "heading": "Compact Where It Counts",
-            "text": "<p>A cart should earn its place in the trunk. Rovic folding designs make storage simpler before and after the round.</p>",
-            "color_text": "#ffffff",
-            "color_background": "#886a51"
-          }
-        },
-        "profile-3": {
-          "type": "profile",
-          "settings": {
-            "image": "shopify://shop_images/70af73ae-5a3e-4108-ae31-4d21a7d89d7d.png",
-            "heading": "Details With a Purpose",
-            "text": "<p>From bag support to console storage, every touchpoint is designed for the way golfers actually play.</p>",
-            "color_text": "#ffffff",
-            "color_background": "#2e2d45"
-          }
-        }
-      },
-      "block_order": [
-        "profile-1",
-        "profile-2",
-        "profile-3"
-      ],
-      "settings": {
+        "style": "with-border",
         "columns": 3,
-        "carousel_on_desktop": false,
-        "layout": "default",
-        "image_ratio": "portrait",
-        "image_ratio_mobile": "portrait",
-        "columns_mobile": "1",
-        "swipe_on_mobile": true,
-        "heading": "",
+        "text_alignment": "left",
+        "heading": "Multicolumn",
         "heading_size": "title-md",
-        "heading_alignment": "text-left justify-start",
+        "heading_alignment": "text-center md:items-center",
         "heading_tag": "h2",
         "subheading": "",
         "description": "",
@@ -399,13 +358,13 @@
         "button_link": "",
         "button_external": false,
         "button_icon": true,
-        "highlighted_text": "scribble",
+        "highlighted_text": "none",
         "highlighted_scribble": "circle",
         "highlighted_reveal": false,
         "color_text": "",
         "color_background": "",
         "gradient_background": "",
-        "color_highlight": "#ccd8b5",
+        "color_highlight": "",
         "gradient_highlight": "",
         "color_button_text": "",
         "color_button_background": "",
@@ -744,8 +703,7 @@
     "main",
     "rich_text_wnwMVp",
     "multicolumn_k3TqQC",
-    "images-with-text",
-    "portfolio",
+    "multicolumn_with_icons_b8LX6r",
     "scrolling-text",
     "testimonials",
     "rich-text",
