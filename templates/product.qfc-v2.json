@@ -859,6 +859,7 @@
     },
     "rovic_reviews": {
       "type": "rovic-product-reviews",
+      "disabled": true,
       "settings": {}
     },
     "video_with_text_cfW9rJ": {
